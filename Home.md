@@ -13,9 +13,9 @@ Win10 including ubuntu subsystem.
 # Angular Setup
 * ng new projectname
 * install AngularMaterial and Angular CDK:
-** cd projectname
-** npm install --save @angular/material @angular/cdk @angular/animations 
-** npm install --save hammerjs
+* * cd projectname
+* * npm install --save @angular/material @angular/cdk @angular/animations 
+* * npm install --save hammerjs
 * Add shared module for all material
-** https://stackoverflow.com/questions/45166844/how-to-import-angular-material-in-project
-** npm install --save @angular/flex-layout
+* * https://stackoverflow.com/questions/45166844/how-to-import-angular-material-in-project
+* * npm install --save @angular/flex-layout
