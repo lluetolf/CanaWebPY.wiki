@@ -1,10 +1,16 @@
+# Intro
+A private Python/Angular project to track the expenses of a sugar cane plantation.
+
 # Setup
-Win10 including ubuntu subsystem.
+Win10 including WSL (Ubuntu 16.04.6 LTS)
+**Windows**
 * PyCharm
-* VisualStudio Code 
-* apt-get update && apt-get upgrade 
+* VisualStudio Code
+**Ubuntu**
+* GIT ~2.23.0
 * https://github.com/nodesource/distributions/blob/master/README.md#deb 
-* npm install npm@latest -g 
+* npm install npm@latest -g
+* Run: apt-get update && apt-get upgrade  
 * https://help.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
 * sudo npm install -g @angular/cli@latest
 * sudo npm install -g yarn
